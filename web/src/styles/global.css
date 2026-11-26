@@ -117,6 +117,17 @@ input {
   font-weight:600;
   color:var(--ink);
 }
+.publication-notice {
+  background:var(--wash);
+  border-block:1px solid var(--rule);
+  padding-block:16px;
+}
+.publication-notice p {
+  max-width:75ch;
+  margin-top:4px;
+  font-size:15px;
+  line-height:1.5;
+}
 h1,h2,h3,p {
   margin:0;
 }

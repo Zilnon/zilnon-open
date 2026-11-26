@@ -24,6 +24,12 @@ const demo = publication.reports.some(report => report.demo);
       <nav aria-label="Main navigation">{navigation.map(([href, label]) => <a href={href} aria-current={path === href ? 'page' : undefined}>{label}</a>)}</nav>
     </header>
     {demo && <aside class="demo-notice"><div class="shell"><strong>Demonstration edition.</strong> Synthetic reports show the reading experience. They are not actual financial news or company analysis.</div></aside>}
+    {!demo && <aside class="publication-notice" aria-label="Publication update">
+      <div class="shell">
+        <strong>New public reports are paused</strong>
+        <p>Our Reddit feed is unavailable. We’ll resume publishing once we hear back from Reddit and can restore access. <a href="/archive/">Read past reports</a>.</p>
+      </div>
+    </aside>}
     <main id="main" class="shell"><slot /></main>
     <footer class="site-footer shell"><div><a class="footer-brand" href="/">Zilnon Open</a><p>Research to read. Decisions remain yours.</p><p>Generated reports are unreviewed. Not investment advice.</p></div><div class="footer-links"><a href="/about/">Methodology & limitations</a><a href="https://github.com/Zilnon/zilnon-open" rel="noreferrer">Source code ↗</a><span>All times in Singapore · SGT (UTC+8)</span></div></footer>
   </body>
